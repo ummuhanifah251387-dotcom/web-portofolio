@@ -71,8 +71,6 @@ section main img{
     
 }
 
-
-
 .mynavbar .navbar-brand{
     font-family: 'sacramento';
     font-size: 2rem;
@@ -197,3 +195,140 @@ color: rgb(8, 8, 8);
     width: 400px;
     margin-bottom: 80px;
 }
+
+
+/* media overy */
+/* extra large */
+@media(max-width: 1200){
+    .hero .about .project .kontak{
+        transform: translateX(-50%) translateY(45px);
+    }
+}
+
+@media (max-width: 1000){
+    .hero .about .project .kontak {
+        display: none;
+    }
+}
+
+/* Laptop */
+@media (max-width: 992){
+    html{
+        font-size: 70%;
+    }
+    .hero .about .project .kontak{
+        display: none;
+    }
+}
+
+/* tablet */
+@media (max-width:768px){
+    html{
+        font-size: 50%;
+    }
+  
+    } 
+    .maynavbar .nav-link {
+        font-size: 2rem;
+        
+    }
+    .hero .project .kontak {
+        background-image: url(img/bg1.jpg) !important;
+        background-size: cover !important;
+        min-height: 100vh !important;
+        margin-top: -6rem !important;
+        padding-top: 25rem !important;
+        padding-bottom: 25rem !important;
+        
+    }
+    
+    .about{
+        margin-left: 10px;
+        font-size: 70%;
+    }
+
+    section main img{
+        width: 80%;
+        box-shadow: 0 0 10px rgb(0, 0, 0);
+        margin-left: 40px;
+    }
+
+    .about img{
+        width: 70%;
+        box-shadow: 0 0 10px rgb(0, 0, 0);
+        margin-left: 150px;
+        margin-bottom: 50px;
+    }
+    .project img{
+        width: 70%;
+        box-shadow: 0 0 10px rgb(0, 0, 0);
+        margin-left: 150px;
+        margin-bottom: 50px;
+    }
+    .kontak img{
+        width: 70%;
+        box-shadow: 0 0 10px rgb(0, 0, 0);
+        margin-left: 150px;
+        margin-bottom: 50px;
+    }
+
+    .hero .about .project .kontak {
+        display: none;
+    }
+   
+
+/* mobile phone */
+@media (max-width: 576px){
+    html{
+        font-size: 45%;
+    }
+
+    .hero .about .project .kontak {
+        background-image: url(img/bg1.jpg) !important;
+        background-size: cover !important;
+        min-height: 100vh !important;
+        margin-top: -6rem !important;
+        padding-top: 35rem !important;
+        padding-bottom: 30rem !important;
+       
+    }
+
+    .hero-container{
+        flex-direction: column-reverse;
+        text-align: center;
+     
+       }
+    .about-container{
+        flex-direction: column-reverse;
+        text-align: center;
+     
+       }
+    .project-container{
+        flex-direction: column-reverse;
+        text-align: center;
+      
+       }
+    .kontak-container{
+        flex-direction: column-reverse;
+        text-align: center;
+       
+       }
+   .about img{
+        width: 70%;
+        box-shadow: 0 0 10px rgb(0, 0, 0);
+        margin-left: 0px;
+        margin-bottom: 50px;
+   }
+       .project img{
+        width: 70%;
+        box-shadow: 0 0 10px rgb(0, 0, 0);
+        margin-left: 0px;
+        margin-bottom: 50px;
+    }
+    .kontak img{
+        width: 60%;
+        box-shadow: 0 0 10px rgb(0, 0, 0);
+        margin-left: 0px;
+        margin-bottom: 50px;
+        margin-top: 150px;
+    }
