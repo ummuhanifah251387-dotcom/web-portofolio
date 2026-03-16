@@ -1,0 +1,194 @@
+:root{
+    --abu: #858082;
+    --bg: #282344;
+    --da: #272729;
+    --shadow: 0 2px 2px rgb(0, 0, 0 /0.5)
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-size: 1.2rem;
+    font-family: 'work sant', sans-serif;
+    height: 100vh;
+    position: relative;
+    background-image: url(img/bg1.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px 40px;
+}
+
+.hero-text{
+    max-width: 600px;
+    margin-left: 20px;
+}
+
+.hero h4{
+    font-family: 'sacramento';
+    font-size: 3.5rem;
+}
+
+.hero h1{
+    font-family: 'inter';
+    font-size: 5rem;
+    font-weight: 600;
+    text-shadow: 0 0 1px transparent, 0 1px 2px rgba(0, 0, 0, 0.8s);
+}
+.hero p{
+    font-family: 'roboto';
+    font-size: 1.2rem;
+}
+.hero a{
+    color: var(--da);
+    background-color: white;
+    border-radius: 10px;
+    max-width: 400px;
+}
+section main img{
+    width: 500px;
+    border-radius: 38%;
+    box-shadow: 0 0 10px rgb(0, 0, 0);
+    margin-bottom: 70px;
+}
+
+.mynavbar{
+    background-color: rgba(255, 255,255,0.3);
+    backdrop-filter: blur(4px);
+}
+
+.mynavbar.offcanvas{
+    height: 100vh;
+    color: #272729;
+}
+
+.mynavbar .navbar-brand, 
+.mynavbar .offcanvas-title{
+    font-family: 'sacramento';
+    font-size: 2rem;
+    color: aliceblue;
+}
+
+.mynavbar .nav-link{
+    text-transform: uppercase;
+color: aliceblue;
+}
+
+
+
+.about-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px 40px;
+}
+
+.about-text{
+    max-width: 500px;
+    margin-left: 20px;
+}
+
+.about h1{
+    font-family: 'inter';
+    font-size: 5rem;
+    font-weight: 600;
+    text-shadow: 0 0 1px transparent, 0 1px 2px rgba(0, 0, 0, 0.8s);
+}
+.about p{
+    font-family: 'roboto';
+    font-size: 1.2rem;
+    text-shadow: 0 0 1px transparent, 0 1px 2px rgba(0, 0, 0, 0.8s);
+}
+.about a{
+    color: var(--da);
+    background-color: white;
+    border-radius: 10px;
+    max-width: 400px;
+}
+.about img{
+    width: 500px;
+    margin-bottom: 70px;
+}
+
+
+
+.project-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px 40px;
+}
+
+.project-text{
+    max-width: 450px;
+    margin-left: 20px;
+}
+
+.project h1{
+    font-family: 'inter';
+    font-size: 5rem;
+    font-weight: 600;
+    text-shadow: 0 0 1px transparent, 0 1px 2px rgba(0, 0, 0, 0.8s);
+}
+.project p{
+    font-family: 'roboto';
+    font-size: 1.2rem;
+    text-shadow: 0 0 1px transparent, 0 1px 2px rgba(0, 0, 0, 0.8s);
+    margin-right: 100px;
+}
+.project a{
+    color: var(--da);
+    background-color: white;
+    border-radius: 10px;
+    max-width: 400px;
+}
+.project img{
+    width: 400px;
+    margin-bottom: 80px;
+}
+
+
+
+.kontak-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px 40px;
+}
+
+.kontak-text{
+    max-width: 450px;
+    margin-left: 20px;
+}
+
+.kontak h1{
+    font-family: 'inter';
+    font-size: 5rem;
+    font-weight: 600;
+    text-shadow: 0 0 1px transparent, 0 1px 2px rgba(0, 0, 0, 0.8s);
+}
+.kontak p{
+    font-family: 'roboto';
+    font-size: 1.2rem;
+    text-shadow: 0 0 1px transparent, 0 1px 2px rgba(0, 0, 0, 0.8s);
+    margin-right: 100px;
+}
+.kontak a{
+    color: var(--da);
+    background-color: white;
+    border-radius: 10px;
+    max-width: 400px;
+}
+.kontak img{
+    width: 400px;
+    margin-bottom: 80px;
+}
