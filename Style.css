@@ -66,24 +66,29 @@ section main img{
     backdrop-filter: blur(4px);
 }
 
-.mynavbar.offcanvas{
+.mynavbar .offcanvas{
     height: 100vh;
-    color: #272729;
+    
 }
 
-.mynavbar .navbar-brand, 
+
+
+.mynavbar .navbar-brand{
+    font-family: 'sacramento';
+    font-size: 2rem;
+    color: rgb(249, 253, 253);
+}
+
 .mynavbar .offcanvas-title{
     font-family: 'sacramento';
     font-size: 2rem;
-    color: aliceblue;
+    color: rgb(45, 46, 46);
 }
 
 .mynavbar .nav-link{
     text-transform: uppercase;
-color: aliceblue;
+color: rgb(8, 8, 8);
 }
-
-
 
 .about-container{
     display: flex;
